@@ -56,9 +56,7 @@ class NavegadorWeb:
         """
         return self.current_page
 
-# ---------------------------
-# Ejemplo de uso / pruebas
-# ---------------------------
+
 if __name__ == "__main__":
     navegador = NavegadorWeb() #crear instancia del navegador web
 
