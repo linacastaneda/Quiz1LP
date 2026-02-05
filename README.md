@@ -35,6 +35,9 @@ Descripción del problema
 Se requiere implementar una función de autocompletar que, dado un prefijo, devuelva todas las palabras que comienzan con dicho prefijo, de forma similar a los motores de búsqueda y sistemas de sugerencias.
 
 Diseño ( Diagrama)
+
+![Estructura Trie](Problema2_FuncionAutocompletar/AutocompletyarD.png)
+![Estructura Trie](Problema2_FuncionAutocompletar/Autocompletar_DFlujo.png)
  
 Estructura de datos utilizada
 Se utilizó un Trie, compuesto por nodos que contienen un diccionario de hijos y un indicador que marca el final de una palabra.
@@ -54,7 +57,7 @@ Descripción del problema
 Se requiere implementar un sistema que recomiende productos a los usuarios basándose en las compras realizadas por otros usuarios, siguiendo el principio de “los usuarios que compraron X también compraron Y”.
 
 Diseño(Diagrama) 
-
+![Diagrama Recomendaciones](Problema3_RecomendacionProductos/RecomendaciónD.png)
 Para cada usuario se almacena el conjunto de productos que ha comprado. Las recomendaciones se generan comparando los productos comprados por distintos usuarios y detectando coincidencias.
 
 
